@@ -1,4 +1,4 @@
-package com.bebidas.ui;
+package com.bebidas.ui;//tema geral
 
 import javax.swing.*;
 import javax.swing.border.EmptyBorder;
