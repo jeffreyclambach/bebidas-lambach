@@ -15,7 +15,7 @@ public class ClientDAO {
     }
 
 public void insert(Client c) throws SQLException {
-    // Ajuste para tabelas que têm somente: id, name, email, phone
+
     String sql = "INSERT INTO clients (name, email, phone) VALUES (?, ?, ?)";
 
     try (PreparedStatement ps = conn.prepareStatement(sql, Statement.RETURN_GENERATED_KEYS)) {
