@@ -1,0 +1,11 @@
+# NetBeans
+nbproject/private/
+build/
+dist/
+
+# Arquivos compilados Java
+*.class
+
+# Config específicos da máquina
+*.log
+*.tmp
