@@ -1,4 +1,4 @@
-package com.bebidas.dao;
+package com.bebidas.dao; //pacote certo3
 
 import com.bebidas.model.Drink;
 import com.bebidas.model.Order;
